@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.api-out.log
+.api-error.log
+.env
+config.local.ps1
+*.tmp
+*.tsbuildinfo
